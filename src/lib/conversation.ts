@@ -36,7 +36,7 @@ export function voiceAt(convo: Conversation, index: number): Voice {
   return speakerAt(convo, index) === "user" ? (userVoice ?? voice) : voice;
 }
 
-/** Public URL of the pre-generated MP3 for a line. */
+/** Path of the pre-generated MP3 for a line, relative to the app's base URL. */
 export function audioPath(convo: Conversation, index: number): string {
-  return `/audio/${convo.metadata.id}/${index}.mp3`;
+  return `audio/${convo.metadata.id}/${index}.mp3`;
 }

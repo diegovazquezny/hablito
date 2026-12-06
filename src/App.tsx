@@ -46,7 +46,7 @@ function ConversationView({ convo, onExit }: { convo: Conversation; onExit: () =
     setSpeaking(true);
     stopRef.current = speak(
       {
-        src: audioPath(convo, i),
+        src: import.meta.env.BASE_URL + audioPath(convo, i),
         text: lines[i],
         languageCode: voiceAt(convo, i).languageCode,
         // Browser-voice fallback only: lower pitch so the two speakers sound different.
