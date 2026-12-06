@@ -11,6 +11,12 @@ npm run dev
 
 Until you generate the MP3s, the bot speaks with your browser's built-in Spanish voice.
 
+## Deployment
+
+Pushes to `main`, including merged pull requests, deploy to GitHub Pages through `.github/workflows/deploy.yml`: <https://diegovazquezny.github.io/hablito/>
+
+Commit any MP3s in `public/audio/` so the deployed site includes them.
+
 ## Generate natural Spanish audio (Google Cloud TTS)
 
 1. Create a Google Cloud project and enable the **Cloud Text-to-Speech API**.
